@@ -63,6 +63,7 @@
     <a href="#projects"><img src="https://img.shields.io/badge/📜_Projects-161B22?style=flat-square&logoColor=white" alt="Projects" /></a>
     <a href="#synergies"><img src="https://img.shields.io/badge/⚡_Synergies-161B22?style=flat-square&logoColor=white" alt="Synergies" /></a>
     <a href="#telemetry"><img src="https://img.shields.io/badge/📊_Telemetry-161B22?style=flat-square&logoColor=white" alt="Telemetry" /></a>
+    <a href="#github-achievements"><img src="https://img.shields.io/badge/🏆_Achievements-161B22?style=flat-square&logoColor=white" alt="Achievements" /></a>
   </p>
 
   <!-- Animated Pokédex Chassis Divider -->
@@ -86,7 +87,7 @@
 
 > ### 💼 Recruiter Fast-Track // Executive Snapshot
 > - **Target Roles:** AI/ML Systems Engineer • Full-Stack Software Engineer • Embedded Edge IoT Architect
-> - **Availability:** Graduating May 2026 (Open to Summer 2025/2026 Internships & Full-Time Roles)
+> - **Availability:** Graduated May 2026 (Open to Full-Time Roles)
 > - **Location & Timezone:** Chennai, India (IST / UTC+05:30) • Open to Worldwide Remote (US/EU Async Overlap) & Relocation
 > - **Education:** B.Tech in Electronics & Communication Engineering (Specialization: Data Science) — SRMIST (GPA: 9.0+/10)
 > - **Core Stack:** Python (PyTorch, OpenCV) • C/C++ (ESP32, MQTT) • TypeScript/React/Next.js • FastAPI/Django • Docker/CI-CD
@@ -205,7 +206,7 @@
 ║ ROLE      : AI Systems Architect • Data Scientist • Full-Stack      ║
 ║ ACADEMY   : SRM Institute of Science & Technology (B.Tech ECE)       ║
 ║ LOCATION  : Chennai, Tamil Nadu, India 🇮🇳                            ║
-║ STATUS    : Open to Full-Time & Summer 2025/2026 Opportunities       ║
+║ STATUS    : Open to Full-Time Roles // Immediate Availability       ║
 ╠══════════════════════════════════════════════════════════════════════╣
 ║ DOMAIN PROFICIENCY INDEX:                                            ║
 ║   • Multimodal AI & Neural Systems     : ██████████████████ 98%      ║
@@ -383,7 +384,7 @@
       </p>
       <p>
         <a href="docs/projects/pawpal-ai.md"><img src="https://img.shields.io/badge/⚡_Architecture_Spec-00FF88?style=for-the-badge&logoColor=000000" alt="Spec" /></a>
-        <a href="https://github.com/imnotparama" target="_blank"><img src="https://img.shields.io/badge/📁_Source_Code-1F6FEB?style=for-the-badge&logo=github&logoColor=white" alt="Source" /></a>
+        <a href="https://github.com/imnotparama/PawPal" target="_blank"><img src="https://img.shields.io/badge/📁_Source_Code-1F6FEB?style=for-the-badge&logo=github&logoColor=white" alt="Source" /></a>
       </p>
     </td>
     <td width="50%" valign="top">
@@ -407,7 +408,7 @@
       </p>
       <p>
         <a href="docs/projects/smart-parking.md"><img src="https://img.shields.io/badge/⚡_Architecture_Spec-00FF88?style=for-the-badge&logoColor=000000" alt="Spec" /></a>
-        <a href="https://github.com/imnotparama" target="_blank"><img src="https://img.shields.io/badge/📁_Source_Code-1F6FEB?style=for-the-badge&logo=github&logoColor=white" alt="Source" /></a>
+        <a href="https://github.com/imnotparama/smart_parking" target="_blank"><img src="https://img.shields.io/badge/📁_Source_Code-1F6FEB?style=for-the-badge&logo=github&logoColor=white" alt="Source" /></a>
       </p>
     </td>
   </tr>
@@ -433,7 +434,7 @@
       </p>
       <p>
         <a href="docs/projects/busit.md"><img src="https://img.shields.io/badge/⚡_Architecture_Spec-00FF88?style=for-the-badge&logoColor=000000" alt="Spec" /></a>
-        <a href="https://github.com/imnotparama" target="_blank"><img src="https://img.shields.io/badge/📁_Source_Code-1F6FEB?style=for-the-badge&logo=github&logoColor=white" alt="Source" /></a>
+        <a href="https://github.com/imnotparama/Busit_app" target="_blank"><img src="https://img.shields.io/badge/📁_Source_Code-1F6FEB?style=for-the-badge&logo=github&logoColor=white" alt="Source" /></a>
       </p>
     </td>
     <td width="50%" valign="top">
@@ -457,7 +458,7 @@
       </p>
       <p>
         <a href="docs/projects/aquasentry.md"><img src="https://img.shields.io/badge/⚡_Architecture_Spec-00FF88?style=for-the-badge&logoColor=000000" alt="Spec" /></a>
-        <a href="https://github.com/imnotparama" target="_blank"><img src="https://img.shields.io/badge/📁_Source_Code-1F6FEB?style=for-the-badge&logo=github&logoColor=white" alt="Source" /></a>
+        <a href="https://github.com/imnotparama/Aquasentry" target="_blank"><img src="https://img.shields.io/badge/📁_Source_Code-1F6FEB?style=for-the-badge&logo=github&logoColor=white" alt="Source" /></a>
       </p>
     </td>
   </tr>
@@ -483,7 +484,7 @@
       </p>
       <p>
         <a href="docs/projects/combat-engine.md"><img src="https://img.shields.io/badge/⚡_Architecture_Spec-00FF88?style=for-the-badge&logoColor=000000" alt="Spec" /></a>
-        <a href="https://github.com/imnotparama" target="_blank"><img src="https://img.shields.io/badge/📁_Source_Code-1F6FEB?style=for-the-badge&logo=github&logoColor=white" alt="Source" /></a>
+        <a href="https://github.com/imnotparama/imnotparama" target="_blank"><img src="https://img.shields.io/badge/📁_Source_Code-1F6FEB?style=for-the-badge&logo=github&logoColor=white" alt="Source" /></a>
       </p>
     </td>
   </tr>
@@ -513,6 +514,34 @@
 <div align="center">
   <!-- Animated Pokédex Chassis Divider -->
   <img src="https://raw.githubusercontent.com/imnotparama/imnotparama/main/assets/pokedex_divider.svg" width="100%" alt="Dex Divider" />
+</div>
+
+<br/>
+
+<!-- ================================================================= -->
+<!-- GITHUB ACHIEVEMENTS // VERIFIED BADGE COLLECTION                  -->
+<!-- ================================================================= -->
+
+<a name="github-achievements"></a>
+<div align="center">
+
+### 🏆 `> dex.load_github_achievements()`
+
+<p align="center">
+  <a href="https://github.com/imnotparama?tab=achievements" target="_blank">
+    <img src="https://img.shields.io/badge/Pull_Shark-Bronze-CD7F32?style=for-the-badge&logo=github&logoColor=white" alt="Pull Shark Bronze" />
+  </a>
+  <a href="https://github.com/imnotparama?tab=achievements" target="_blank">
+    <img src="https://img.shields.io/badge/Pair_Extraordinaire-Unlocked-8957E5?style=for-the-badge&logo=github&logoColor=white" alt="Pair Extraordinaire" />
+  </a>
+  <a href="https://github.com/imnotparama?tab=achievements" target="_blank">
+    <img src="https://img.shields.io/badge/Quickdraw-Unlocked-00E5FF?style=for-the-badge&logo=github&logoColor=white" alt="Quickdraw" />
+  </a>
+  <a href="https://github.com/imnotparama?tab=achievements" target="_blank">
+    <img src="https://img.shields.io/badge/YOLO-Unlocked-FFD700?style=for-the-badge&logo=github&logoColor=000000" alt="YOLO" />
+  </a>
+</p>
+
 </div>
 
 <br/>
