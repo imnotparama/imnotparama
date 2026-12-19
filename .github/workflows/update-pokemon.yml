@@ -28,13 +28,13 @@ jobs:
 
     steps:
       - name: Checkout main branch
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           ref: main
           fetch-depth: 1
 
       - name: Set up Python 3.11
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: "3.11"
           cache: "pip"
@@ -92,7 +92,7 @@ jobs:
           # Track the real output branch so "no changes" detection works.
           if git ls-remote --exit-code --heads origin output > /dev/null; then
             git fetch origin output --depth=1
-            git checkout output
+            git checkout -B output origin/output
           else
             git checkout --orphan output
             git rm -rf .
