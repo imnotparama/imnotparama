@@ -170,7 +170,7 @@
 ### 🪪 `> dex.load_trainer_card()`
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/imnotparama/imnotparama/main/assets/trainer_card.svg" width="100%" alt="Official Trainer Card" />
+  <img src="https://raw.githubusercontent.com/imnotparama/imnotparama/main/assets/trainer_card.svg?v=20261219b" width="100%" alt="Official Trainer Card" />
 </div>
 
 <br/>
