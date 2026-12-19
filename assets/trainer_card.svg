@@ -72,6 +72,13 @@
       .avatar-ring2 { animation-delay: 1.2s; }
       .live-dot { animation: liveBlink 1.6s ease-in-out infinite; }
       .avatar-bezel { animation: bezelGlow 3.6s ease-in-out infinite; }
+    
+      @keyframes chipGlow { 0%, 100% { opacity: 0.72; } 50% { opacity: 1; } }
+      .stack-chip { animation: chipGlow 4s ease-in-out infinite; }
+      .chip2 { animation-delay: 0.4s; }
+      .chip3 { animation-delay: 0.8s; }
+      .chip4 { animation-delay: 1.2s; }
+      .chip5 { animation-delay: 1.6s; }
     </style>
     <clipPath id="avatarClip">
       <rect x="2" y="2" width="161" height="126" rx="6" />
@@ -146,24 +153,34 @@
     <text x="0" y="74" class="card-mono" font-size="11" fill="#8B949E">REGION:</text>
     <text x="70" y="74" class="card-mono" font-size="12" fill="#C9D1D9">CHENNAI, IN • SRM INSTITUTE OF SCIENCE &amp; TECH</text>
 
-    <!-- Developer Telemetry & Demographics (Repos: 18, Age: 19, DOB: 01/04/07) -->
-    <text x="0" y="100" class="card-mono" font-size="11" fill="#8B949E">REPOS:</text>
-    <text x="60" y="100" class="card-mono" font-size="12" font-weight="bold" fill="#00FF88">18</text>
-
-    <text x="130" y="100" class="card-mono" font-size="11" fill="#8B949E">AGE:</text>
-    <text x="170" y="100" class="card-mono" font-size="12" font-weight="bold" fill="#00E5FF">19</text>
-
-    <text x="240" y="100" class="card-mono" font-size="11" fill="#8B949E">DOB:</text>
-    <text x="280" y="100" class="card-mono" font-size="12" font-weight="bold" fill="#FFE082">01/04/07</text>
-
-    <text x="390" y="100" class="card-mono" font-size="11" fill="#8B949E">COMMITS:</text>
-    <text x="470" y="100" class="card-mono" font-size="12" font-weight="bold" fill="#FF0055">688+ (365d)</text>
+    <!-- Core Stack Chips (no hardcoded repo/commit counts: private work included) -->
+    <text x="0" y="98" class="card-mono" font-size="11" fill="#8B949E">STACK:</text>
+    <g class="stack-chip chip1">
+      <rect x="70" y="84" width="74" height="22" rx="11" fill="#00E5FF" fill-opacity="0.08" stroke="#00E5FF" stroke-width="1" />
+      <text x="107" y="99" text-anchor="middle" class="card-mono" font-size="9.5" font-weight="bold" fill="#00E5FF">AI / ML</text>
+    </g>
+    <g class="stack-chip chip2">
+      <rect x="152" y="84" width="86" height="22" rx="11" fill="#00FF88" fill-opacity="0.08" stroke="#00FF88" stroke-width="1" />
+      <text x="195" y="99" text-anchor="middle" class="card-mono" font-size="9.5" font-weight="bold" fill="#00FF88">EDGE IoT</text>
+    </g>
+    <g class="stack-chip chip3">
+      <rect x="246" y="84" width="102" height="22" rx="11" fill="#FFE082" fill-opacity="0.08" stroke="#FFE082" stroke-width="1" />
+      <text x="297" y="99" text-anchor="middle" class="card-mono" font-size="9.5" font-weight="bold" fill="#FFE082">FULL-STACK</text>
+    </g>
+    <g class="stack-chip chip4">
+      <rect x="356" y="84" width="118" height="22" rx="11" fill="#FF4D8D" fill-opacity="0.08" stroke="#FF4D8D" stroke-width="1" />
+      <text x="415" y="99" text-anchor="middle" class="card-mono" font-size="9.5" font-weight="bold" fill="#FF4D8D">CLOUD / CI-CD</text>
+    </g>
+    <g class="stack-chip chip5">
+      <rect x="482" y="84" width="116" height="22" rx="11" fill="#B388FF" fill-opacity="0.08" stroke="#B388FF" stroke-width="1" />
+      <text x="540" y="99" text-anchor="middle" class="card-mono" font-size="9.5" font-weight="bold" fill="#B388FF">DATA SCIENCE</text>
+    </g>
 
     <!-- Recruiter Fast-Track Status Pill -->
     <rect x="0" y="118" width="630" height="26" rx="6" fill="#0E1724" stroke="#00FF88" stroke-width="1.2" />
-    <circle cx="16" cy="131" r="4.5" fill="#00FF88" />
+    <circle class="live-dot" cx="16" cy="131" r="4.5" fill="#00FF88" />
     <text x="28" y="135" class="card-mono" font-size="10.5" font-weight="bold" fill="#FFFFFF">STATUS:</text>
-    <text x="82" y="135" class="card-mono" font-size="10" font-weight="bold" fill="#00FF88">OPEN TO ROLES (INTERN / FT 2025-2026) • WORLDWIDE REMOTE / RELO</text>
+    <text x="82" y="135" class="card-mono" font-size="10" font-weight="bold" fill="#00FF88">OPEN TO FULL-TIME ROLES • WORLDWIDE REMOTE / RELOCATION</text>
   </g>
 
   <!-- ==================== 8 OFFICIAL GYM BADGES CASE ==================== -->
